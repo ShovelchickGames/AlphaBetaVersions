@@ -9,6 +9,7 @@ Each iteration is a `<version>-<Name>/` folder holding a copy of its tracked fil
 | [`0.1.0-TheKnight/`](0.1.0-TheKnight/) | [The Making of The Knight](https://github.com/ShovelchickGames/Dungine/blob/development/docs/making-of/0.1.0/README.md) |
 | [`0.1.1-TheWizard/`](0.1.1-TheWizard/) | [The Making of The Wizard](https://github.com/ShovelchickGames/Dungine/blob/development/docs/making-of/0.1.1/README.md) |
 | [`0.1.2-TheRogue/`](0.1.2-TheRogue/) | [The Making of The Rogue](https://github.com/ShovelchickGames/Dungine/blob/development/docs/making-of/0.1.2/README.md) |
+| [`0.1.3-TheDragon/`](0.1.3-TheDragon/) | [The Making of The Dragon](https://github.com/ShovelchickGames/Dungine/blob/development/docs/making-of/0.1.3/README.md) |
 
 Each version's making-of lives in the Dungine repository, in `docs/making-of/<version>/`, and links to the files here as `https://github.com/ShovelchickGames/AlphaBetaVersions/blob/main/<folder>/...`.
 
